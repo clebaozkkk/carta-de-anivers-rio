@@ -1,0 +1,122 @@
+1<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎉 Feliz Aniversário, Mizzu! 🎂</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(135deg, #ff9ff3, #feca57, #54a0ff);
+      background-size: 300% 300%;
+      animation: bgMove 8s infinite alternate;
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    @keyframes bgMove {
+      0% { background-position: left; }
+      100% { background-position: right; }
+    }
+
+    h1 {
+      font-size: 2.8em;
+      margin-top: 40px;
+      animation: pop 1.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes pop {
+      from { transform: scale(1); }
+      to { transform: scale(1.1); }
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 20px;
+      padding: 25px;
+      margin: 40px auto;
+      width: 90%;
+      max-width: 600px;
+      box-shadow: 0 0 20px rgba(255,255,255,0.5);
+      backdrop-filter: blur(8px);
+      animation: float 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes float {
+      from { transform: translateY(0px); }
+      to { transform: translateY(-10px); }
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.6em;
+      margin-bottom: 10px;
+    }
+
+    img {
+      width: 90%;
+      max-width: 300px;
+      border-radius: 20px;
+      margin-top: 20px;
+      box-shadow: 0 0 15px rgba(255,255,255,0.6);
+      animation: pop 2s infinite alternate;
+    }
+
+    button {
+      background: #ff6b6b;
+      border: none;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 1.1em;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff9f43;
+      transform: scale(1.1);
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 1em;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎉 Feliz Aniversário, Mizzu! 🎂</h1>
+
+  <div class="card">
+
+    <!-- FOTO DELA -->
+    <img src="https://i.ibb.co/LXNMRD9Q/IMG-20251116-201043-358.jpg" 
+     alt="Foto da Mizzu" 
+     style="width:90%;max-width:300px;border-radius:20px;margin-top:20px;box-shadow:0 0 15px rgba(255,255,255,0.6);">
+
+    <p>Hey, <strong>Mizzu</strong>! 💖</p>
+    <p>Hoje é o seu dia — o dia em que o mundo ficou mais bonito porque você nasceu!</p>
+    <p>Quero te desejar um aniversário cheio de alegria, risadas e amor. Que tudo o que você sonha se torne realidade!</p>
+    <p>Continue sendo essa pessoa incrível, cheia de brilho, energia boa e um coração gigante. 💫</p>
+    <p>Aproveite cada segundo — o dia é TODO seu! 💃🎁</p>
+
+    <button onclick="tocarMusica()">🎵 Tocar música 🎶</button>
+  </div>
+
+  <footer>Com carinho, de quem te deseja um dia tão lindo quanto você 💌</footer>
+
+  <audio id="musica" src="https://cdn.pixabay.com/download/audio/2023/03/23/audio_7e4f0f3d4d.mp3?filename=happy-birthday-song-143021.mp3"></audio>
+
+  <script>
+    function tocarMusica() {
+      document.getElementById("musica").play();
+    }
+  </script>
+
+</body>
+</html>
